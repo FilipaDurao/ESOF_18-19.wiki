@@ -1,4 +1,6 @@
-&nbsp;&nbsp;&nbsp; Em Abril de 2003 foi introduzido na _Child Support Agency_ (CSA), no Reino Unido, um sistema informático desenvolvido pela empresa americana EDS e que agilizaria o processo de distribuição de fundos a pais solteiros e crianças com dificuldades financeiras. No entanto, o sistema foi um falhanço desde o início, deixando milhares de ingleses sem os fundos necessários.
+# EDS Child Support System
+
+&nbsp;&nbsp;&nbsp; Em Abril de 2003 foi introduzido na _Child Support Agency_ (CSA), no Reino Unido, um sistema informático desenvolvido pela empresa americana _Electronic Data Systems_ (EDS) que agilizaria o processo de distribuição de fundos a pais solteiros e crianças com dificuldades financeiras. No entanto, o sistema foi um falhanço desde o início, deixando milhares de ingleses sem os fundos necessários.
 
 <p align="center">
 <img src="http://top-10-list.org/wp-content/uploads/2010/03/EDS-Fails-Child-Support.jpg" alt="alt text" width="200" height="100">
@@ -22,3 +24,12 @@
 
 &nbsp;&nbsp;&nbsp; Finalmente em 2007 a CSA foi encerrada e substituída pela _Child Maintenance and Enforcement Commission_ o que encerrou o caso do falhanço do sistema.
 
+&nbsp;&nbsp;&nbsp; Para evitar o desastre provocado, deveria ter sido feita uma melhor análise às exigências necessárias para o funcionamento do programa, como o cálculo dos fundos a ser distribuídos por cada família. Também teria sido mais oportuno uma reestruturação à vez dos sistemas da CSA e da DWP para evitar conflitos entre os dois programas. À falta dessa possibilidade deveria ter existido uma maior comunicação entre as equipas que desenvolveram os dois projetos, tendo em conta que a sua falha levou a um gasto de milhões de libras pelo estado inglês e à falta de fundos de subsistência para milhares de famílias.
+
+## Bibliografia
+* https://raygun.com/blog/costly-software-errors-history/
+* https://www.zdnet.com/article/child-support-it-failures-savaged/
+* https://www.computerworld.com/article/2566427/app-development/problems-bedevil-eds-case-management-project-for-u-k--s-child-support-agency.html
+* https://www.theguardian.com/technology/2003/nov/25/internet.childrensservices
+* https://www.theregister.co.uk/2004/04/26/child_support_agency_it_failure/
+* https://www.theguardian.com/society/2006/feb/09/childrensservices.politics
