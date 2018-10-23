@@ -2,7 +2,7 @@
 
 ## Brief History
 	
-In 1997, Eric S. Raymond wrote the essay “The Cathedral and the Bazaar”, where he compares Open Source Software Development to a Bazaar and traditional Software Development methods to a Cathedral. He stated that, like a cathedral, traditional methods for Software Development are very structured, planned and carefully organized. He proceeded to compare Open Source Development to a Bazaar, where he described it as "a great babbling bazaar of differing agendas and approaches."
+In 1997, Eric S. Raymond wrote the essay “The Cathedral and the Bazaar”, where he compares Open Source Software (OSS) Development to a Bazaar and traditional Software Development methods to a Cathedral. He stated that, like a cathedral, traditional methods for Software Development are very structured, planned and carefully organized. He proceeded to compare Open Source Development to a Bazaar, where he described it as "a great babbling bazaar of differing agendas and approaches."
 	
 
 ## Principles
@@ -17,7 +17,16 @@ In 1997, Eric S. Raymond wrote the essay “The Cathedral and the Bazaar”, whe
 
 ## Tools
 
-//TODO
+### Version Control
+Version control platforms and tools help manage the multiple versions of the same software. It is very helpful to keep  the documentation and the code organized and to store the versions committed along the time, so it’s always possible to return to a previous version when mistakes are made in a more recent version. 
+
+### Issue and Bug Trackers
+This tools help developers to keep track of the issues raised an the bugs that appear along the process. Because OSS Development has very big teams with people scattered throughout the world. This kind of tools help to keep the teams working on the right topics and focusing on the critical subjects, so the software keeps improving.
+
+### Communication
+The nature of the teams associated with OSS projects makes communication an imperative part in achieving success for such projects. The main tools used can be sorted into two categories: mailing lists (to keep participants up to date in the latest developments) and chat rooms (to promote the active discussion of ideas).
+	
+
 
 
 ## Pros and Cons
@@ -53,3 +62,4 @@ The last group is the "Users" group. It includes all the previous groups, but th
 * https://en.wikipedia.org/wiki/Linus%27s_Law
 * https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4052554
 * https://wiki.pentaho.com/display/BEEKEEPER/2.+The+Principles+of+Open+Source
+
